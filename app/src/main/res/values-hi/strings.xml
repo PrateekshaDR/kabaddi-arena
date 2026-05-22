@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">शिशु-स्नेह</string>
+    <string name="tagline">आपके शिशु का पहला साल, हमारे साथ</string>
+    <string name="tagline_hindi">Aapke Shishu Ka Pehla Saal, Humare Saath</string>
+
+    <string name="choose_language">अपनी भाषा चुनें</string>
+    <string name="choose_language_hindi">Apni Bhasha Chunein</string>
+    <string name="continue_text">आगे बढ़ें</string>
+    <string name="continue_text_hindi">Aage Badhein</string>
+
+    <string name="who_are_you">आप कौन हैं?</string>
+    <string name="who_are_you_hindi">Aap kaun hain?</string>
+    <string name="new_mother">नई माँ</string>
+    <string name="new_mother_hindi">Nayi Maa</string>
+    <string name="asha_worker">आशा वर्कर</string>
+    <string name="asha_worker_hindi">ASHA Karyakarta</string>
+
+    <string name="create_profile">शिशु प्रोफ़ाइल बनाएं</string>
+    <string name="baby_name">शिशु का नाम</string>
+    <string name="baby_name_hindi">Shishu Ka Naam</string>
+    <string name="date_of_birth">जन्म तिथि</string>
+    <string name="date_of_birth_hindi">Janm Tithi</string>
+    <string name="gender">लिंग</string>
+    <string name="gender_hindi">Ling</string>
+    <string name="birth_weight">जन्म का वज़न (किग्रा)</string>
+    <string name="birth_weight_hindi">Janm Ka Wazan</string>
+    <string name="birth_length">जन्म की लंबाई (सेमी)</string>
+    <string name="birth_length_hindi">Janm Ki Lambai</string>
+    <string name="create_profile_button">प्रोफ़ाइल बनाएं</string>
+
+    <string name="growth_tracking">विकास ट्रैकिंग</string>
+    <string name="vaccination_calendar">टीकाकरण कैलेंडर</string>
+    <string name="milestone_checklist">उपलब्धि चेकलिस्ट</string>
+    <string name="feeding_guide">आहार मार्गदर्शन</string>
+
+    <string name="daily_tip">आज की सलाह</string>
+    <string name="daily_tip_hindi">Aaj Ki Salah</string>
+    <string name="next_vaccination">अगला टीका</string>
+    <string name="emergency_contacts">आपातकालीन संपर्क</string>
+
+    <string name="add_measurement">नई माप जोड़ें</string>
+    <string name="weight_kg">वज़न (किग्रा)</string>
+    <string name="height_cm">लंबाई (सेमी)</string>
+    <string name="save_measurement">माप सहेजें</string>
+
+    <string name="pending">बाकी</string>
+    <string name="done">पूर्ण</string>
+    <string name="skipped">छोड़ा</string>
+    <string name="due_date">नियत तिथि</string>
+    <string name="prevents">रोकता है</string>
+
+    <string name="yes">हाँ</string>
+    <string name="no">नहीं</string>
+    <string name="not_yet">अभी नहीं</string>
+
+    <string name="ask_assistant">AI सहायक से पूछें</string>
+    <string name="ask_question">अपना सवाल लिखें…</string>
+    <string name="clear_chat">चैट मिटाएं</string>
+
+    <string name="settings">सेटिंग्स</string>
+    <string name="enable_notifications">सूचनाएं सक्षम करें</string>
+    <string name="app_language">ऐप भाषा</string>
+    <string name="data_privacy">डेटा गोपनीयता</string>
+    <string name="clear_chat_history">चैट इतिहास मिटाएं</string>
+
+    <string name="asha_dashboard">आशा डैशबोर्ड</string>
+    <string name="manage_families">परिवार प्रबंधित करें</string>
+    <string name="family_list">परिवार सूची</string>
+    <string name="add_family">नया परिवार जोड़ें</string>
+    <string name="batch_reminders">समूह अनुस्मारक भेजें</string>
+
+    <string name="weight_alert">वज़न चेतावनी - कृपया डॉक्टर से संपर्क करें</string>
+    <string name="weight_normal">वज़न सामान्य सीमा में है</string>
+</resources>

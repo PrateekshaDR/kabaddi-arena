@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="status_bar_color">#121824</color>
+    <color name="primary">#E05A36</color>
+    <color name="primary_dark">#B03F21</color>
+</resources>
