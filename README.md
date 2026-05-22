@@ -4,6 +4,14 @@
 
 ---
 
+## App Screenshots
+
+| Match History Screen | Match Analysis (Top) | Match Analysis (Bottom) |
+| :---: | :---: | :---: |
+| <img src="screenshots/ss1.jpeg" width="260" alt="Match History Screen" /> | <img src="screenshots/ss2.jpeg" width="260" alt="Match Analysis Dashboard" /> | <img src="screenshots/ss3.jpeg" width="260" alt="Raid Heatmap & Video Link" /> |
+
+---
+
 ## 1. Core Vision & Impact Goals
 - **Rural Talent Digitization:** Providing player analytics where traditional scoreboards and statistics do not exist.
 - **Data-Driven Discipline:** Encouraging Kabaddi athletes to identify weak zones on the court and improve their success rates.
